@@ -226,7 +226,7 @@ class MainActivity : AppCompatActivity() {
                     groundElevM = groundElev,
                     code = selectedCode,
                     timestampMs = System.currentTimeMillis(),
-                    tiltDeg = tilt
+                    tiltDeg = tilt.toDouble()
                 )
                 points.add(pt)
 
