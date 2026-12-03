@@ -1,0 +1,118 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="18dp">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="ชื่อสายทาง / โครงการ"
+            android:textSize="12.5sp" />
+
+        <EditText
+            android:id="@+id/etProjectName"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:inputType="text" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:text="ค่าระดับหมุดเริ่มต้น Start BM (ม.)"
+            android:textSize="12.5sp" />
+
+        <EditText
+            android:id="@+id/etStartBm"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:inputType="numberDecimal|numberSigned" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:text="ระยะความสูงพื้นถึงเข็มขัด Belt Offset (ม.)"
+            android:textSize="12.5sp" />
+
+        <EditText
+            android:id="@+id/etBeltOffset"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:inputType="numberDecimal" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:text="กม. เริ่มต้น Start Station (ม. เช่น 0 หรือ 100)"
+            android:textSize="12.5sp" />
+
+        <EditText
+            android:id="@+id/etStartStation"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:inputType="numberDecimal" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:text="ความยาว 1 ก้าว Step Length (ม. เช่น 0.70)"
+            android:textSize="12.5sp" />
+
+        <EditText
+            android:id="@+id/etStepLen"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:inputType="numberDecimal" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="10dp"
+            android:text="วิธีวางเครื่องตอนคาลิเบรตจุดเริ่ม (Start BM)"
+            android:textSize="12.5sp"
+            android:textStyle="bold" />
+
+        <RadioGroup
+            android:id="@+id/rgCalMode"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content">
+
+            <RadioButton
+                android:id="@+id/rbBeltOverBm"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="ทาบระดับเข็มขัดเหนือหมุด Start BM" />
+
+            <RadioButton
+                android:id="@+id/rbDirectOnBm"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="วางเครื่องบนหมุด Start BM โดยตรง (แล้วเดินทาบเข็มขัด)" />
+        </RadioGroup>
+
+        <CheckBox
+            android:id="@+id/cbSimMode"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:text="โหมดจำลอง Barometer (ใช้ทดสอบเมื่อเครื่องไม่มีเซ็นเซอร์)" />
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btnResetSurvey"
+            style="@style/Widget.Material3.Button.OutlinedButton"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="10dp"
+            android:text="ล้างจุดสำรวจทั้งหมดและเริ่มสายใหม่"
+            android:textColor="@color/status_red" />
+    </LinearLayout>
+</ScrollView>

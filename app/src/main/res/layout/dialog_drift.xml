@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:padding="18dp">
+
+    <TextView
+        android:id="@+id/tvDriftInfo"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="จุดปิดท้าย: --"
+        android:textSize="14sp" />
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="12dp"
+        android:text="ค่าระดับหมุดปลายทางจริง End BM (ม.)"
+        android:textSize="12.5sp" />
+
+    <EditText
+        android:id="@+id/etEndBmKnown"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="เช่น 101.250"
+        android:inputType="numberDecimal|numberSigned" />
+
+    <RadioGroup
+        android:id="@+id/rgDriftBasis"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="8dp">
+
+        <RadioButton
+            android:id="@+id/rbDriftTime"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:checked="true"
+            android:text="เฉลี่ยแก้ตามเวลาที่ผ่านไป (แนะนำสำหรับ Barometer)" />
+
+        <RadioButton
+            android:id="@+id/rbDriftDist"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="เฉลี่ยแก้ตามระยะทางสะสม" />
+    </RadioGroup>
+</LinearLayout>
